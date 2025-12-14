@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La inclusión educativa</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #000000;
+      --accent: #000000;
+      --accent2: #444444;
+      --card: #ffffff;
+      --muted: #555555;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    header {
+      background: #ffffff;
+      padding: 3rem 2rem;
+      border-bottom: 4px solid #000000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      color: #000000;
+    }
+
+    header p {
+      max-width: 900px;
+      margin-top: 1.2rem;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    nav {
+      background: #000000;
+      display: flex;
+      justify-content: center;
+      gap: 1.2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    nav button {
+      background: #ffffff;
+      border: 2px solid #ffffff;
+      color: #000000;
+      padding: 0.6rem 1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: 600;
+    }
+
+    nav button:hover {
+      background: #000000;
+      color: #ffffff;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 2rem;
+    }
+
+    section {
+      display: none;
+      background: #ffffff;
+      padding: 3rem;
+      border-radius: 0;
+      border: 1px solid #000000;
+      animation: fadeIn 0.6s ease;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-top: 0;
+      color: #000000;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 0.5rem;
+    }
+
+    h3 {
+      color: #000000;
+      margin-top: 2rem;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.6rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+      border-top: 3px solid #000000;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .highlight {
+      font-weight: bold;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>La inclusión educativa</h1>
+  <p>Un recorrido conceptual, normativo y psicopedagógico sobre uno de los pilares fundamentales de los sistemas educativos contemporáneos. La inclusión educativa se aborda aquí como un derecho, un proceso y un compromiso ético con la diversidad.</p>
+</header>
+
+<nav>
+  <button onclick="showSection('inicio')">Inicio</button>
+  <button onclick="showSection('concepto')">Concepto</button>
+  <button onclick="showSection('principios')">Principios</button>
+  <button onclick="showSection('fundamentos')">Fundamentos teóricos</button>
+  <button onclick="showSection('ecuador')">Ecuador</button>
+  <button onclick="showSection('psicopedagogia')">Psicopedagogía</button>
+  <button onclick="showSection('desafios')">Desafíos</button>
+  <button onclick="showSection('referencias')">Referencias</button>
+  <button onclick="showSection('contacto')">Contacto</button>
+</nav>
+
+<main>
+  <section id="inicio" class="active">
+    <h2>Introducción</h2>
+    <p>La <span class="highlight">inclusión educativa</span> se ha convertido en uno de los ejes centrales del debate pedagógico contemporáneo, al constituirse como una respuesta ética, social y educativa frente a la diversidad del estudiantado. Más allá de un enfoque asistencialista, la inclusión propone una transformación profunda de las estructuras escolares para garantizar el derecho a una educación de calidad para todos.</p>
+    <p>Desde la psicopedagogía, la inclusión educativa se concibe como un proceso dinámico que requiere análisis crítico, reflexión constante y acciones sistemáticas orientadas a la eliminación de barreras para el aprendizaje y la participación.</p>
+  </section>
+
+  <section id="concepto">
+    <h2>¿Qué es la inclusión educativa?</h2>
+    <p>La inclusión educativa se define como el proceso mediante el cual los sistemas educativos buscan identificar, reducir y eliminar las barreras que limitan el aprendizaje y la participación de los estudiantes. Duk y Echeita (2008) señalan que la inclusión no consiste en adaptar al estudiante al sistema, sino en transformar el sistema educativo para responder a la diversidad.</p>
+    <p>Este enfoque reconoce que la diversidad es una característica inherente a toda comunidad educativa y que las diferencias individuales —cognitivas, culturales, sociales o físicas— deben ser consideradas como oportunidades de enriquecimiento pedagógico.</p>
+  </section>
+
+  <section id="principios">
+    <h2>Principios fundamentales de la inclusión educativa</h2>
+    <ul>
+      <li><strong>Equidad educativa:</strong> ofrecer a cada estudiante los apoyos necesarios para aprender.</li>
+      <li><strong>Educación para todos:</strong> garantizar acceso, permanencia y culminación del proceso educativo.</li>
+      <li><strong>Participación:</strong> promover la implicación activa del estudiantado en la vida escolar.</li>
+      <li><strong>Eliminación de barreras:</strong> identificar obstáculos físicos, curriculares y actitudinales.</li>
+      <li><strong>Respeto a la diversidad:</strong> valorar las diferencias como un recurso pedagógico.</li>
+    </ul>
+  </section>
+
+  <section id="fundamentos">
+    <h2>Fundamentos teóricos</h2>
+    <p>Casanova y Rodríguez (2009) conciben la inclusión educativa como un horizonte de posibilidades que exige cambios estructurales en la cultura escolar, la organización institucional y la práctica docente. Desde esta perspectiva, la inclusión no se limita a acciones aisladas, sino que requiere una transformación profunda del sistema educativo.</p>
+    <p>De la Rosa Domínguez (2024) resalta que la inclusión educativa implica un compromiso colectivo que involucra a docentes, directivos, familias y profesionales de apoyo, destacando el papel de la orientación educativa y la intervención psicopedagógica.</p>
+  </section>
+
+  <section id="ecuador">
+    <h2>La inclusión educativa en el Ecuador</h2>
+    <p>En el Ecuador, la inclusión educativa se encuentra respaldada por un marco normativo que reconoce la educación como un derecho fundamental. La Constitución de la República y la Ley Orgánica de Educación Intercultural (LOEI) establecen principios de igualdad, equidad y atención a la diversidad.</p>
+    <p>No obstante, a pesar de los avances normativos, persisten desafíos relacionados con la formación docente, la disponibilidad de recursos especializados y la implementación efectiva de prácticas inclusivas, especialmente en contextos rurales y vulnerables.</p>
+  </section>
+
+  <section id="psicopedagogia">
+    <h2>El rol del psicopedagogo</h2>
+    <p>El psicopedagogo desempeña un papel estratégico en la consolidación de la inclusión educativa. Su labor se centra en la evaluación psicopedagógica, la prevención de dificultades de aprendizaje, el diseño de estrategias inclusivas y el acompañamiento a docentes y familias.</p>
+    <p>Desde este enfoque, la inclusión deja de ser un discurso normativo y se convierte en una práctica educativa concreta, contextualizada y sostenible.</p>
+  </section>
+
+  <section id="desafios">
+    <h2>Desafíos actuales</h2>
+    <ul>
+      <li>Persistencia de enfoques asistencialistas.</li>
+      <li>Formación docente insuficiente en educación inclusiva.</li>
+      <li>Limitada disponibilidad de recursos humanos especializados.</li>
+      <li>Brechas territoriales y socioeconómicas.</li>
+    </ul>
+  </section>
+
+  <section id="referencias">
+    <h2>Referencias</h2>
+    <p>de la Rosa Domínguez, D. (2024). <em>La inclusión educativa</em>. Revista de Orientación Educativa AOSMA, (33), 44–47.</p>
+    <p>Casanova, M. A., & Rodríguez, H. J. (2009). <em>La inclusión educativa, un horizonte de posibilidades</em>. Editorial La Muralla.</p>
+    <p>Duk, C., & Echeita, G. (2008). Inclusión educativa. <em>Revista Latinoamericana de Educación Inclusiva</em>, 2(1), 11–12.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p><strong>Autor:</strong> Jurger Velez</p>
+    <p><strong>Correo:</strong> Jvelezc8@uteq.edu.ec</p>
+    <p><em>Creado solo con el fin de educar ;)</em></p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 · Blog académico · La inclusión educativa</p>
+</footer>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll('section').forEach(section => section.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
